@@ -1,5 +1,7 @@
 # QNAP EasyTier 插件 (带现代 WebUI 管理面板)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   <img src="icons/easytier.png" width="100" height="100" alt="EasyTier QNAP Logo">
 </p>
