@@ -1,7 +1,5 @@
 # QNAP EasyTier 插件 (带现代 WebUI 管理面板)
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
-
 <p align="center">
   <img src="icons/easytier.png" width="100" height="100" alt="EasyTier QNAP Logo">
 </p>
@@ -15,7 +13,7 @@
   <img src="https://img.shields.io/badge/Architecture-x86__64%20%7C%20arm__64-brightgreen" alt="Arch">
   <img src="https://img.shields.io/badge/EasyTier%20Core-v2.6.4-orange" alt="Core">
   <img src="https://img.shields.io/badge/QTS-5.0%2B%20%2F%20QuTS%20hero-blueviolet" alt="QTS">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-lightgrey" alt="License"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 ---
@@ -154,5 +152,5 @@ cd qnap-easytier
 
 ## 📜 许可证
 
-- 本插件开源代码遵循 [Apache-2.0 License](LICENSE)。
+- 本插件代码遵循 [MITNC-1.0 License](LICENSE)。
 - EasyTier 核心程序版权归 [EasyTier 开源团队](https://github.com/EasyTier/EasyTier) 所有。
